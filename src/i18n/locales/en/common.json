@@ -1,0 +1,23 @@
+{
+  "welcome": "Welcome",
+  "save": "Save",
+  "cancel": "Cancel",
+  "dashboard": {
+    "title": "Dashboard Overview",
+    "totalUsers": "Total Users",
+    "activeSubscriptions": "Active Subscriptions",
+    "fromLastMonth": "+{{percent}}% from last month"
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page not found",
+    "description": "Sorry, we couldn't find the page you're looking for.",
+    "backHome": "Go back home"
+  },
+  "admin": {
+    "panel": "Admin Panel",
+    "dashboard": "Dashboard",
+    "welcomeUser": "Welcome, {{name}}",
+    "logout": "Log Out"
+  }
+}

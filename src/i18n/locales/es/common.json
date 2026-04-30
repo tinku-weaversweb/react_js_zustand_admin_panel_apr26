@@ -1,0 +1,23 @@
+{
+  "welcome": "Bienvenido",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "dashboard": {
+    "title": "Resumen del panel",
+    "totalUsers": "Usuarios totales",
+    "activeSubscriptions": "Suscripciones activas",
+    "fromLastMonth": "+{{percent}}% del mes pasado"
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Página no encontrada",
+    "description": "Lo sentimos, no pudimos encontrar la página que buscas.",
+    "backHome": "Volver al inicio"
+  },
+  "admin": {
+    "panel": "Panel de administración",
+    "dashboard": "Panel",
+    "welcomeUser": "Bienvenido, {{name}}",
+    "logout": "Cerrar sesión"
+  }
+}
